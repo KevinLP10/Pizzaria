@@ -1,0 +1,14 @@
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\bin\Debug\Pizzaria.exe.config
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\bin\Debug\Pizzaria.exe
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\bin\Debug\Pizzaria.pdb
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.csproj.AssemblyReference.cache
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.pizzariaForm.resources
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.Properties.Resources.resources
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.csproj.GenerateResource.cache
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.csproj.CoreCompileInputs.cache
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.exe
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.pdb
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.exe.config
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.cadastroform.resources
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.Cardápio.resources
+C:\Users\HOME ACER\OneDrive\Área de Trabalho\Pizzaria Projeto\Pizzaria\obj\Debug\Pizzaria.loginForm.resources
